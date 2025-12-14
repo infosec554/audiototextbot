@@ -1,0 +1,4 @@
+ALTER TABLE users DROP COLUMN IF EXISTS streak;
+ALTER TABLE users DROP COLUMN IF EXISTS max_streak;
+ALTER TABLE users DROP COLUMN IF EXISTS last_active_date;
+ALTER TABLE users DROP COLUMN IF EXISTS total_conversions;

@@ -1,0 +1,4 @@
+ALTER TABLE users ADD COLUMN IF NOT EXISTS remaining_seconds int NOT NULL DEFAULT 1800;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS last_bonus_date date;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS coin_balance int NOT NULL DEFAULT 0;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS premium_until timestamptz;
